@@ -1,0 +1,5 @@
+./selection_sort data.txt             
+data.txt
+zsh: segmentation fault  ./selection_sort data.txt
+
+ずっとこれで詰まる〜〜〜
